@@ -1,0 +1,24 @@
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+<hibernate-configuration>
+    <session-factory>
+
+        <property name="hibernate.connection.url">
+            jdbc:mysql://127.0.0.1:3307/phone_store?useSSL=false&amp;allowPublicKeyRetrieval=true&amp;serverTimezone=UTC
+        </property>
+
+        <property name="hibernate.connection.username">phoneuser</property>
+        <property name="hibernate.connection.password">1234</property>
+
+        <property name="hibernate.dialect">org.hibernate.dialect.MySQLDialect</property>
+        <property name="hibernate.hbm2ddl.auto">update</property>
+        <property name="hibernate.show_sql">true</property>
+        <property name="hibernate.format_sql">true</property>
+
+        <mapping class="phonestore.model.User"/>
+        <mapping class="phonestore.model.Phone"/>
+        <mapping class="phonestore.model.Order"/>
+        <mapping class="phonestore.model.OrderItem"/>
+    </session-factory>
+</hibernate-configuration>
